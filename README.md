@@ -33,15 +33,15 @@ Edit the `config.js` file to personalize your love website:
 ```javascript
 const CONFIG = {
     // Your partner's name (will be used throughout the website)
-    partnerName: "Your Love's Name",
+    partnerName: "Pearl",
     
     // Your name (optional, for signature)
-    yourName: "Your Name",
+    yourName: "Given",
     
     // Custom messages
     messages: {
-        subtitle: "you light up my world in ways words can't express ✨",
-        loveNote: "your personalized love message here...",
+        subtitle: "you light up my world in ways words can't express Nakupenda✨",
+        loveNote: "From the first day i saw you Nikakudedi I miss you Mpenzi My Pearl 🦪 hope we'll meet soon you mean life to me never forget you will be always in my heart ❤️ love Given hapa nakupenda sana 🫶🫶🫶",
         // ... more customizable messages
     }
 };
